@@ -4,6 +4,14 @@ A keyframe animation studio with a draggable timeline, easing curves, a live pre
 
 **Live demo:** https://ayo-2010.github.io/choreograph/
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Five pose tracks: X, Y, scale, rotate and opacity
